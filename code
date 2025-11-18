@@ -41,7 +41,7 @@ const pipeGap = 150;
 let gameOver = false;
 let score = 0;
 
-// Create pipes every 90 frames
+// Create pipes every 10 frames
 let frame = 0;
 
 // Jump on click or space
